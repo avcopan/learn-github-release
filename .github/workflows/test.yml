@@ -1,0 +1,11 @@
+name: Hello World Workflow
+
+on: [push] # This workflow will run on every push to the repository
+
+jobs:
+  build:
+    runs-on: ubuntu-latest # Specify the operating system for the runner
+
+    steps:
+      - name: Say Hello
+        run: echo "Hello World!" # The command to execute
