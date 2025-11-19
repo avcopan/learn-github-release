@@ -170,8 +170,8 @@ packages:
   timestamp: 1763060439129
 - pypi: ./
   name: learn-github-release
-  version: 2025.11.3
-  sha256: c336a83ea6a80d6bcc28cc77acda215967b2877e7a3dc7a6d3a2a0dbdba9a71b
+  version: 2025.11.4
+  sha256: 14ca3f1a7549b33552a529cfb7f25ad1fce424f12a9b58232b8363c92e9e0225
   requires_python: '>=3.11'
   editable: true
 - conda: https://conda.anaconda.org/conda-forge/linux-64/lexid-2021.1006-py312h7900ff3_7.conda
